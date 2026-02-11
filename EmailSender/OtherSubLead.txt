@@ -1,0 +1,32 @@
+function DisplayOtherLeadSubSourceText() {
+   
+    var dropdown = document.getElementById("ddlCntLeadSubSource");
+    var textbox = document.getElementById("txtOtherLeadSubSource");
+    var lbl = document.getElementById("lblOtherLeadSubSources");
+
+    if (dropdown.value === "3059") {
+        textbox.style.display = "block";
+        lbl.style.display = "inline";   //
+    } else {
+        textbox.style.display = "none";
+        lbl.style.display = "none";
+        textbox.value = "";
+    }
+}
+
+
+
+
+<div class="col-xs-2 col-sm-2 col-md-2 col-lg-2">
+				<div class="form-group">
+					<spna id="lblOtherLeadSubSources" class="title"  style="display:none;"> 
+						Other Sub Source
+					</spna>
+					<div class="w-100">
+						  <input type="text"
+						   id="txtOtherLeadSubSource"
+						   class="form-control"
+						   style="display:none;" />
+					</div>
+				</div>
+</div>
